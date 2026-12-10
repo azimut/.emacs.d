@@ -16,6 +16,9 @@
 
 (use-package company-arduino)
 (use-package auto-minor-mode)
+
+;; $ sudo usermod -G dialout -a $USER
+;; $ arduino-cli core install arduino:avr
 (use-package arduino-cli-mode
   :mode "\\.ino\\'"
   :config (setq arduino-cli-warnings 'all

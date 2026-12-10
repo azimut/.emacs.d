@@ -191,6 +191,11 @@
               ("q" . kill-current-buffer))
   :ensure nil)
 
+(use-package makefile-mode
+  :ensure nil
+  :bind (:map makefile-mode-map
+              ("C-c C-c" . recompile)))
+
 (use-package recentf
   :bind ("C-S-t" . recentf-open-most-recent-file)
   :custom
@@ -229,11 +234,13 @@
 (load-file "~/.emacs.d/prog.el")
 (load-file "~/.emacs.d/ui.el")
 
+(load-file "~/.emacs.d/lang/postscript.el")
+(load-file "~/.emacs.d/lang/pov.el")
 (load-file "~/.emacs.d/lang/scad.el")
 ;(load-file "~/.emacs.d/lang/awk.el")
 ;(load-file "~/.emacs.d/lang/c.el")
 ;(load-file "~/.emacs.d/lang/clojure.el")
-;(load-file "~/.emacs.d/lang/elisp.el")
+(load-file "~/.emacs.d/lang/elisp.el")
 ;(load-file "~/.emacs.d/lang/elm.el")
 ;(load-file "~/.emacs.d/lang/erlang.el")
 ;(load-file "~/.emacs.d/lang/futhark.el")
@@ -243,7 +250,8 @@
 ;(load-file "~/.emacs.d/lang/javascript.el")
 ;(load-file "~/.emacs.d/lang/lisp.el")
 ;(load-file "~/.emacs.d/lang/lua.el")
-;(load-file "~/.emacs.d/lang/markup.el")
+(load-file "~/.emacs.d/lang/markup.el")
+(load-file "~/.emacs.d/lang/org.el")
 ;(load-file "~/.emacs.d/lang/ocaml.el")
 (load-file "~/.emacs.d/lang/python.el")
 ;(load-file "~/.emacs.d/lang/shell.el")
